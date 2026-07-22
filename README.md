@@ -1,2 +1,3 @@
-# olámundo
-repositorio local
+# olá, mundo
+REPOSITORIA CRIADO NA AULA DE GIT
+
